@@ -1,0 +1,81 @@
+HELP.md
+
+# Maven
+
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / STS
+
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# NetBeans
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+# VS Code
+
+.vscode/
+
+# Logs
+
+*.log
+logs/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+
+.env
+.env.*
+
+# Local Configuration
+
+application-local.yml
+application-local.yaml
+application-dev.yml
+application-dev.yaml
+
+# Generated Files
+
+out/
+
+# Coverage
+
+coverage/
+jacoco.exec
+
+# Frontend (future React app)
+
+node_modules/
+dist/
+
+# Package managers
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+src/main/resources/application-local.yml
